@@ -1,31 +1,49 @@
+<Label>:
+    font_name: app.app_font_name
+
+<Button>:
+    font_name: app.app_font_name
+
+<TextInput>:
+    font_name: app.app_font_name
+
+<RoundedButton>:
+    background_normal: ''
+    background_down: ''
+    background_color: self.bg_color
+    color: self.fg_color
+    bold: True
+
+<SoftTextInput>:
+    background_normal: ''
+    background_active: ''
+    background_color: 1, 1, 1, 1
+    foreground_color: 0.12, 0.20, 0.18, 1
+    hint_text_color: 0.50, 0.52, 0.50, 1
+    cursor_color: 0.16, 0.50, 0.46, 1
+    padding: [dp(12), dp(12), dp(12), dp(12)]
+
+<CardBox>:
+    canvas.before:
+        Color:
+            rgba: 1, 1, 1, 1
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [dp(8)]
+
 <Home>:
-    BoxLayout:
-        orientation: 'horizontal'
-        padding:
-        canvas.before:
-            Color:
-                rgba: 75/255, 138/255, 102/255, 1  
-            Rectangle:
-                pos: self.pos
-                size: self.size
+    canvas.before:
+        Color:
+            rgba: 244/255, 247/255, 243/255, 1
+        Rectangle:
+            pos: self.pos
+            size: self.size
 
 <MainScr>:
-    BoxLayout:
-        orientation: 'vertical'
-        padding:
-        canvas.before:
-            Color:
-                rgba: 75/255, 138/255, 102/255, 1  
-            Rectangle:
-                pos: self.pos
-                size: self.size
-
-        
-
-        
-
-        
-
-
-
-            
+    canvas.before:
+        Color:
+            rgba: 244/255, 247/255, 243/255, 1
+        Rectangle:
+            pos: self.pos
+            size: self.size
