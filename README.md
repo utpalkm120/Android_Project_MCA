@@ -1,6 +1,6 @@
-# Mobile-Translation-Application
+# Android_Project_MCA
 
-A mobile translation app built with Kivy, `googletrans`, speech recognition, and text-to-speech. This is a conversion of the original PyQt desktop application.
+Mobile translation app built with Kivy, `googletrans`, speech recognition, and text-to-speech. This is a conversion of the original PyQt desktop application.
 
 ## Setup
 
@@ -22,6 +22,6 @@ python -m pip install -r requirements.txt
 
 Open the `Mobile-Translation-Application` folder itself in VS Code and select the interpreter:
 
-`.\.venv\Scripts\python.exe`
-
-The workspace now includes `.vscode/settings.json` and `.vscode/launch.json` so Run/Debug uses the repo virtual environment instead of a system Python like 3.13.
+```text
+.\.venv\Scripts\python.exe
+```
